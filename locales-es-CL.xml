@@ -140,7 +140,7 @@
     <term name="webpage">página web</term>
 
     <!-- SHORT ITEM TYPE FORMS -->
-    <term name="article-journal" form="short">art. de revista académica</term>
+    <term name="article-journal" form="short">art. de rev. académica</term>
     <term name="article-magazine" form="short">art. de revista</term>
     <term name="article-newspaper" form="short">art. de periódico</term>
     <!-- book is in the list of locator terms -->
