@@ -22,7 +22,7 @@
       <name>Isabelly Silva</name>
     </translator>
     <rights license="http://creativecommons.org/licenses/by-sa/3.0/">This work is licensed under a Creative Commons Attribution-ShareAlike 3.0 License</rights>
-    <updated>2026-12-16T00:00:00+00:00</updated>
+    <updated>2026-12-29T00:00:00+00:00</updated>
   </info>
   <style-options punctuation-in-quote="false" limit-day-ordinals-to-day-1="true"/>
   <date form="text">
@@ -93,9 +93,9 @@
     <!-- SHORT GENERAL TERMS -->
     <term name="anonymous" form="short">anôn.</term>
     <term name="circa" form="short">c.</term>
-    <term name="no date" form="short">s. d.</term> <!-- sine datum -->
-    <term name="no-place" form="short">s. l.</term> <!-- sine loco -->
-    <term name="no-publisher" form="short">s. n.</term> <!-- sine nomine -->
+    <term name="no date" form="short">s.d.</term> <!-- sine datum -->
+    <term name="no-place" form="short">s.l.</term> <!-- sine loco -->
+    <term name="no-publisher" form="short">s.n.</term> <!-- sine nomine -->
     <term name="reference" form="short">
       <single>ref.</single>
       <multiple>refs.</multiple>
